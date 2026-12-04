@@ -89,8 +89,8 @@ EtsyBulk Pro is being prepared for the following browsers:
 Official extension store links will be added after publication.
 
 - **Chrome:** Coming Soon
-- **Firefox:** Coming Soon
-- **Edge:** Coming Soon
+- **Firefox:** [Install from Firefox Store](https://addons.mozilla.org/en-GB/firefox/addon/etsybulk-pro-etsy-shop-manager/)
+- **Edge:** [Install from Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/etsybulk-pro-%E2%80%93-allinone/hagaekjapbfnilpjmbfkdepdegalpmca)
 
 ## Screenshots
 
